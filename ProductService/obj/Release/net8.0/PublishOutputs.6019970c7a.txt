@@ -1,0 +1,12 @@
+D:\SandeepSirTraining\CICD\ProductService\publish\ProductService.exe
+D:\SandeepSirTraining\CICD\ProductService\publish\appsettings.Development.json
+D:\SandeepSirTraining\CICD\ProductService\publish\appsettings.json
+D:\SandeepSirTraining\CICD\ProductService\publish\ProductService.dll
+D:\SandeepSirTraining\CICD\ProductService\publish\ProductService.deps.json
+D:\SandeepSirTraining\CICD\ProductService\publish\ProductService.runtimeconfig.json
+D:\SandeepSirTraining\CICD\ProductService\publish\ProductService.pdb
+D:\SandeepSirTraining\CICD\ProductService\publish\Microsoft.AspNetCore.OpenApi.dll
+D:\SandeepSirTraining\CICD\ProductService\publish\Microsoft.OpenApi.dll
+D:\SandeepSirTraining\CICD\ProductService\publish\Swashbuckle.AspNetCore.Swagger.dll
+D:\SandeepSirTraining\CICD\ProductService\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\SandeepSirTraining\CICD\ProductService\publish\Swashbuckle.AspNetCore.SwaggerUI.dll

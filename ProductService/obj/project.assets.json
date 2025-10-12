@@ -487,11 +487,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Sandeep Sir Training\\CICD\\ProductService\\ProductService.csproj",
+      "projectUniqueName": "D:\\SandeepSirTraining\\CICD\\ProductService\\ProductService.csproj",
       "projectName": "ProductService",
-      "projectPath": "D:\\Sandeep Sir Training\\CICD\\ProductService\\ProductService.csproj",
+      "projectPath": "D:\\SandeepSirTraining\\CICD\\ProductService\\ProductService.csproj",
       "packagesPath": "C:\\Users\\Swati\\.nuget\\packages\\",
-      "outputPath": "D:\\Sandeep Sir Training\\CICD\\ProductService\\obj\\",
+      "outputPath": "D:\\SandeepSirTraining\\CICD\\ProductService\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Swati\\AppData\\Roaming\\NuGet\\NuGet.Config",
